@@ -1,0 +1,18 @@
+{
+    "title": "Panelo Lite",
+    "description": "Free and open-source admin dashboard template built with Tailwind CSS v4 and plain HTML, with 12 pages, dark mode and a responsive sidebar.",
+    "tags": [
+        "HTML",
+        "Dashboard",
+        "Tailwind CSS"
+    ],
+    "stargazers_count": 0,
+    "thumbnail": "panelo-lite.png",
+    "frameworks": [
+        {
+            "name": "HTML",
+            "demo": "https://powerphp-net.github.io/panelo-lite/",
+            "repo": "powerphp-net/panelo-lite"
+        }
+    ]
+}
